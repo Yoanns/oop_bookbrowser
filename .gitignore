@@ -1,0 +1,13 @@
+__pycache__/
+
+venv/
+env/
+ENV/
+.venv/
+.python-version
+
+.vscode/
+.idea/
+
+.DS_Store
+*.log
